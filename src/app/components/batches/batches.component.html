@@ -59,7 +59,7 @@
                 <td><span class="badge" [class]="getStatusBadge(b.status)">{{ b.status | titlecase }}</span></td>
                 @if (auth.isAdmin()) {
                   <td>
-                    <div style="display:flex;gap:6px">
+                    <div style="display:flex;gap:14px">
                       <button class="btn btn-secondary btn-sm btn-icon" (click)="openModal(b)">
                         <span class="material-icons" style="font-size:16px!important">edit</span>
                       </button>

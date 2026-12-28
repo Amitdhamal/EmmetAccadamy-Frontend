@@ -12,8 +12,9 @@
 }
 
 .date-pill {
-    background: var(--white-faint);
-    border: 1px solid var(--navy-border);
+    background: var(--surface-gradient);
+    border: 0;
+    box-shadow: var(--shadow-control);
     border-radius: 20px;
     padding: 6px 16px;
     font-size: 13px;
@@ -30,18 +31,19 @@
 .notice-item,
 .batch-item {
     padding: 14px 0;
-    border-bottom: 1px solid var(--navy-border);
+    border-bottom: 0;
 }
 
 .notice-item:last-child,
 .batch-item:last-child {
-    border-bottom: none;
+    border-bottom: 0;
     padding-bottom: 0;
 }
 
 .capacity-bar {
     height: 6px;
-    background: var(--navy-light);
+    background: var(--surface);
+    box-shadow: var(--shadow-inset);
     border-radius: 3px;
     overflow: hidden;
 }

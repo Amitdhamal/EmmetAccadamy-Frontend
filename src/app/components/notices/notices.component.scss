@@ -16,7 +16,7 @@
 
 .notice-card {
     background: var(--navy-mid);
-    border: 1.5px solid var(--navy-border);
+    border: 0;
     border-radius: var(--radius);
     padding: 20px;
     margin-bottom: 14px;
@@ -24,18 +24,18 @@
 }
 
 .notice-card:hover {
-    border-color: rgba(255, 107, 43, 0.3);
+    box-shadow: var(--shadow-large);
 }
 
 .notice-card.pinned {
-    border-color: rgba(255, 107, 43, 0.4);
-    background: rgba(255, 107, 43, 0.04);
+    border: 0;
+    background: var(--surface-gradient);
 }
 
 .notice-meta {
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 14px;
     margin-bottom: 8px;
     flex-wrap: wrap;
 }
@@ -67,7 +67,7 @@
 
 .notice-actions {
     display: flex;
-    gap: 6px;
+    gap: 14px;
 }
 
 .empty-state {

@@ -40,14 +40,15 @@
 .course-topics {
     display: flex;
     flex-wrap: wrap;
-    gap: 6px;
+    gap: 14px;
     margin-bottom: 14px;
 }
 
 .topic-chip {
-    background: var(--white-faint);
-    border: 1px solid var(--navy-border);
-    border-radius: 4px;
+    background: var(--surface-gradient);
+    border: 0;
+    box-shadow: var(--shadow-control);
+    border-radius: var(--radius-sm);
     padding: 2px 8px;
     font-size: 11px;
     color: var(--white-dim);
@@ -89,5 +90,5 @@
     align-items: center;
     justify-content: space-between;
     padding-top: 12px;
-    border-top: 1px solid var(--navy-border);
+    border-top: 0;
 }

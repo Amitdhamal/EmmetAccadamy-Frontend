@@ -18,7 +18,7 @@
     .bg-glow {
       position: absolute;
       width: 600px; height: 600px;
-      background: radial-gradient(circle, rgba(255,107,43,0.12) 0%, transparent 70%);
+      background: radial-gradient(circle, rgba(242, 85, 31, 0.12) 0%, transparent 70%);
       top: -100px; right: -100px;
       pointer-events: none;
     }
@@ -34,7 +34,7 @@
     .brand { text-align: center; }
     .brand-icon {
       width: 60px; height: 60px;
-      background: var(--orange);
+      background: var(--surface-gradient);
       border-radius: 16px;
       display: flex;
       align-items: center;
@@ -42,7 +42,7 @@
       margin: 0 auto 16px;
       box-shadow: var(--shadow-orange);
     }
-    .brand-icon .material-icons { font-size: 32px !important; color: #fff; }
+    .brand-icon .material-icons { font-size: 32px !important; color: var(--orange); }
     .brand h1 { font-size: 32px; letter-spacing: -0.5px; }
     .brand p { color: var(--white-dim); font-size: 14px; margin-top: 4px; }
     .login-card { width: 100%; }
@@ -51,18 +51,18 @@
     .demo-accounts {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 14px;
       flex-wrap: wrap;
-      background: var(--white-faint);
-      border: 1px solid var(--navy-border);
+      background: var(--surface-gradient);
+      border: 0;
       border-radius: var(--radius-sm);
       padding: 10px 14px;
       margin-bottom: 20px;
     }
     .demo-label { font-size: 12px; color: var(--white-dim); margin-right: 4px; }
     .demo-btn {
-      background: var(--orange-glow);
-      border: 1px solid rgba(255,107,43,0.3);
+      background: var(--surface-gradient);
+      border: 0;
       color: var(--orange);
       border-radius: 6px;
       padding: 4px 12px;
@@ -71,22 +71,22 @@
       cursor: pointer;
       transition: var(--transition);
     }
-    .demo-btn:hover { background: var(--orange); color: #fff; }
+    .demo-btn:hover { background: var(--surface-gradient); color: var(--orange); }
     .pwd-toggle {
       position: absolute; right: 12px; top: 50%; transform: translateY(-50%);
-      background: none; border: none; color: var(--white-dim); cursor: pointer;
+      background: var(--surface-gradient); border: 0; box-shadow: var(--shadow-control); color: var(--white-dim); cursor: pointer;
       padding: 2px; display: flex;
     }
     .error-msg {
       display: flex; align-items: center; gap: 8px;
-      background: rgba(255,77,109,0.1); border: 1px solid rgba(255,77,109,0.3);
+      background: var(--surface-gradient); border: 0; box-shadow: var(--shadow-control);
       color: var(--danger); border-radius: var(--radius-sm); padding: 10px 14px;
       font-size: 14px; margin-bottom: 16px;
     }
     .spinner {
       width: 18px; height: 18px;
-      border: 2px solid rgba(255,255,255,0.3);
-      border-top-color: #fff;
+      border: 2px solid rgba(82, 97, 125, 0.24);
+      border-top-color: var(--orange);
       border-radius: 50%;
       animation: spin 0.8s linear infinite;
     }

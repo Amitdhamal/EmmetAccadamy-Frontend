@@ -13,19 +13,19 @@
       <!-- Stats -->
       <div class="stats-grid" style="margin-bottom:24px">
         <div class="stat-card">
-          <div class="stat-icon" style="background:rgba(255,107,43,0.15)"><span class="material-icons text-orange">school</span></div>
+          <div class="stat-icon"><span class="material-icons text-orange">school</span></div>
           <div class="stat-info"><div class="value">{{ data.students().length }}</div><div class="label">Total Students</div></div>
         </div>
         <div class="stat-card">
-          <div class="stat-icon" style="background:rgba(16,212,142,0.12)"><span class="material-icons text-success">check_circle</span></div>
+          <div class="stat-icon"><span class="material-icons text-success">check_circle</span></div>
           <div class="stat-info"><div class="value">{{ byStatus('active') }}</div><div class="label">Active</div></div>
         </div>
         <div class="stat-card">
-          <div class="stat-icon" style="background:rgba(245,197,66,0.12)"><span class="material-icons" style="color:var(--warning)">pending</span></div>
+          <div class="stat-icon"><span class="material-icons" style="color:var(--warning)">pending</span></div>
           <div class="stat-info"><div class="value">{{ pendingFeeCount() }}</div><div class="label">Fee Pending</div></div>
         </div>
         <div class="stat-card">
-          <div class="stat-icon" style="background:rgba(16,212,142,0.12)"><span class="material-icons text-success">emoji_events</span></div>
+          <div class="stat-icon"><span class="material-icons text-success">emoji_events</span></div>
           <div class="stat-info"><div class="value">{{ byStatus('completed') }}</div><div class="label">Completed</div></div>
         </div>
       </div>
@@ -97,7 +97,7 @@
                 <td style="font-size:13px">{{ s.enrollmentDate | date:'MMM d, y' }}</td>
                 @if(auth.isStaff() ||auth.isAdmin()) {
                   <td>
-                    <div style="display:flex;gap:6px">
+                    <div style="display:flex;gap:14px">
                       <button class="btn btn-secondary btn-sm btn-icon" (click)="openModal(s)">
                         <span class="material-icons" style="font-size:16px!important">edit</span>
                       </button>

@@ -1,14 +1,14 @@
     .mini-avatar {
         width: 32px;
         height: 32px;
-        background: linear-gradient(135deg, var(--orange), #ff4d6d);
+        background: var(--surface-gradient);
         border-radius: 50%;
         display: flex;
         align-items: center;
         justify-content: center;
         font-size: 12px;
         font-weight: 700;
-        color: #fff;
+        color: var(--orange);
         flex-shrink: 0;
     }
 
